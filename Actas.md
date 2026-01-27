@@ -1,5 +1,5 @@
 # Acta 1: 27/01/2026
-### Participantes:
+### Participantes
 UO302313 - David Fernando Bolaños Lopez
 UO294946 - Raúl Velasco Vizán
 UO301919 - Ángela Nistal Guerrero
