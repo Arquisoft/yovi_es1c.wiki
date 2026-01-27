@@ -1,10 +1,10 @@
 # Acta 1: 27/01/2026
 ### Participantes
-UO302313 - David Fernando Bolaños Lopez
-UO294946 - Raúl Velasco Vizán
-UO301919 - Ángela Nistal Guerrero
-UO300731 - Olai Navarro Baizán
-UO301831 - Alejandro Requena Roncero
+* UO302313 - David Fernando Bolaños Lopez
+* UO294946 - Raúl Velasco Vizán
+* UO301919 - Ángela Nistal Guerrero
+* UO300731 - Olai Navarro Baizán
+* UO301831 - Alejandro Requena Roncero
 ### Temas tratados
 * Se ha realizado un breve análisis de la funcionalidad del código inicial aportado por los profesores.
 * Se han aprendido las reglas principales del juego Y que será implementado.
