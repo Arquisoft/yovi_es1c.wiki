@@ -8,5 +8,5 @@ El equipo está formado por:
 * UO301831 - Alejandro Requena Roncero
 
 Hemos realizado las siguientes reuniones, con sus correspondientes actas:
-* [Acta 1: 27/01/2026](https://github.com/Arquisoft/yovi_es1c/wiki/Actas#acta-1-27012026)
-* [Acta 2: 03/02/2026](https://github.com/Arquisoft/yovi_es1c/wiki/Actas#acta-2-3022026)
+* [Acta 1: 27/01/2026](https://github.com/Arquisoft/yovi_es1c/wiki/Acta-1-27012026)
+* [Acta 2: 03/02/2026](https://github.com/Arquisoft/yovi_es1c/wiki/Acta-2-3022026)
