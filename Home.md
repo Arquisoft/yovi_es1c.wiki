@@ -11,3 +11,4 @@ Hemos realizado las siguientes reuniones, con sus correspondientes actas:
 * [Acta 1: 27/01/2026](https://github.com/Arquisoft/yovi_es1c/wiki/Acta-1:-27-01-2026)
 * [Acta 2: 03/02/2026](https://github.com/Arquisoft/yovi_es1c/wiki/Acta-2:-3-02-2026)
 * [Acta 3: 10/02/2026](https://github.com/Arquisoft/yovi_es1c/wiki/Acta-3:-10-02-2026)
+* [Acta 4: 17/02/2026](https://github.com/Arquisoft/yovi_es1c/wiki/Acta-4:-17-02-2026)
